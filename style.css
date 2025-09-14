@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #6a5acd;
+}
+h1{
+    text-align: center;
+    margin-top: 3%;
+    color: aqua;
+    font-family: Russo One;
+    letter-spacing: 2px;
+}
+.container{
+    margin-top: 3%;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10%;
+}
+.card{
+    text-align: center;
+    width: 500px;
+    height: auto;
+    background-color: #dcdcdc;
+    border-radius: 10px;
+    box-shadow: rgba(12, 12, 13, 0.1) 0px 1px 0px, rgba(9, 9, 12, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 48px;
+}
+p{
+    padding-top: 8%;
+    font-size: x-large;
+    font-weight: bold;
+    font-family: Carter One;
+}
+.suggestions{
+    display: grid;
+    flex-direction: row;
+    margin-top: 5%;
+    row-gap: 40px;
+    font-size: larger;
+    font-weight: bold;
+    text-align: left;
+    padding-left: 10%;
+    padding-right: 10%;
+    font-family: sans-serif;
+}
+@media (max-width: 1024px){
+    h1{
+        margin-top: 30%;
+    }
+}
+@media (max-width: 168px){
+    h1{
+        margin-top: 10%;
+    }
+}
+@media (max-width: 480px){
+    h1{
+        margin-top: 36%;
+    }
+    .card{
+        width: 90%;
+    }
+}
+.sug1{
+    border: none;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 3px 0px;;
+    padding: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.sug1:hover{
+    transform: scale(1.1);
+}
+.sug2{
+    border: none;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 3px 0px;;
+    padding: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.sug2:hover{
+    transform: scale(1.1);
+}
+.sug3{
+    border: none;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 3px 0px;;
+    padding: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.sug3:hover{
+    transform: scale(1.1);
+}
+.nextBtn{
+    margin-top:20px;
+    margin-bottom: 20px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    width: 120px;
+    padding: 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    border: none;
+    color: white;
+    font-size: larger;
+    font-weight: bold;
+    background-color: rgb(87, 175, 204);
+    box-shadow: rgba(59, 69, 108, 0.17) 0px -23px 25px 0px inset, rgba(72, 125, 212, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;;
+}
+.nextBtn:hover{
+    background-color: rgb(80, 175, 175);
+    transform: scale(1.1);
+}
+@keyframes spin{
+    0%{
+        transform: rotate(3deg);
+    }
+    25%{
+        transform: rotate(-3deg);
+    }
+    50%{
+        transform: rotate(3deg);
+    }
+    100%{
+        transform: rotate(-3deg);
+    }
+}
+.wrong{
+    background-color: red;
+    color: white;
+    animation-name: spin;
+    animation-duration: 0.4s;
+}
+.right{
+    background-color: rgb(56, 213, 56);
+    color: white;
+    animation-name: spin;
+    animation-duration: 0.4s;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.showScore{
+    padding-top: 5px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: xx-large;
+}
